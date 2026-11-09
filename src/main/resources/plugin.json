@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "version": "${project.version}",
+  "platformSdkVersion": "${platform.sdk.min.version}",
+	"plugins": [
+		{
+			"class": "dev.nuclr.plugin.core.panel.k8s.K8sFilePanelPlugin",
+			"type": "FilePanel",
+			"id": "dev.nuclr.plugin.core.panel.k8s",
+			"name": "Kubernetes",
+			"version": "${project.version}",
+			"description": "Browse Kubernetes clusters through kubectl in Nuclr Commander's FilePanel: contexts, namespaces, workloads, logs and pod shells.",
+			"author": "Nuclr Development Team",
+			"license": "Apache-2.0",
+			"website": "https://nuclr.dev",
+			"pageUrl": "https://github.com/nuclrdev/plugin-filepanel-k8s",
+			"docUrl": "https://github.com/nuclrdev/plugin-filepanel-k8s",
+			"developer": "Official",
+			"singleton": false
+		}
+	]
+}
